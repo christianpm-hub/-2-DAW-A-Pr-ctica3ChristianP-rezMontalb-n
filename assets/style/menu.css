@@ -1,0 +1,451 @@
+/* BANNER */
+.banner-menu {
+    background-image: url(../img/menu_hero.png);
+}
+
+/*------------------ RANKED DISHES SECTION --------------------*/
+.ranked-dishes {
+    width: 100%;
+    padding-block: 5rem;
+
+    .ranked-dishes-content {
+        width: 100%;
+        padding-block: 7rem;
+
+        .dishes {
+            width: 100%;
+            margin-top: 5rem;
+            margin-bottom: 5rem;
+
+            @media screen and (max-width: 1400px) {
+
+
+                &:nth-child(1) {
+                    margin-top: 15rem;
+                }
+
+                &:nth-child(2),
+                &:nth-child(3),
+                &:nth-child(4) {
+                    margin-top: clamp(20rem, 17.391rem + 8.696vw, 25rem);
+                }
+            }
+        }
+
+        .dish-1 {
+            background-image: url(../img/ranked-dishes-1.png);
+
+            .dish-content{
+                h2{
+                     text-wrap: nowrap;
+                }
+            }
+        }
+
+        .dish-2 {
+            background-image: url(../img/ranked-dishes-2.png);
+        }
+
+        .dish-3 {
+            background-image: url(../img/ranked-dishes-3.png);
+            .dish-content{
+                h2{
+                     text-wrap: nowrap;
+                }
+            }
+        }
+
+        .dish-4 {
+            background-image: url(../img/ranked-dishes-4.png);
+        }
+
+        .dish-1,
+        .dish-2,
+        .dish-3,
+        .dish-4 {
+            height: clamp(20rem, 9rem + 36.667vw, 53rem);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: relative;
+
+            .dish-content {
+                position: absolute;
+                width: 25%;
+
+                h2 {
+                    color: var(--gold);
+                    font-size: clamp(2rem, 1.333rem + 2.222vw, 4rem);
+                    text-transform: uppercase;
+                    font-weight: 600;
+
+                    @media screen and (max-width: 500px) {
+                        text-wrap: wrap;
+                    }
+                }
+
+                .ranked-dishes-desc {
+                    font-family: var(--main-font-family);
+                    font-size: clamp(0.75rem, 0.667rem + 0.278vw, 1rem);
+                    font-weight: 400;
+                    color: var(--white-letters);
+                    padding-block: clamp(1rem, 0.667rem + 1.111vw, 2rem);
+                }
+
+                .ranked-dishes-info {
+                    text-transform: uppercase;
+                    display: flex;
+                    justify-content: start;
+                    gap: 20px;
+                    align-items: center;
+                    flex-flow: row nowrap;
+                    font-size: clamp(0.6rem, 0.55rem + 0.167vw, 0.75rem);
+                    padding-block: 1rem;
+                    font-family: var(--main-font-family);
+
+                    .origin {
+                        p {
+                            color: var(--white-letters);
+                            font-weight: 100;
+
+                            strong {
+                                font-weight: 800;
+                            }
+                        }
+                    }
+
+                    .dry-aging {
+                        p {
+                            color: var(--white-letters);
+                            font-weight: 100;
+
+                            strong {
+                                color: var(--gold);
+                                font-weight: 800;
+                            }
+                        }
+                    }
+                }
+
+                @media screen and (max-width: 1400px) {
+                    width: 80%;
+                }
+            }
+        }
+
+        .dish-1,
+        .dish-3 {
+            @media screen and (max-width: 1400px) {
+                background-position: right;
+            }
+
+            .dish-content {
+                left: 5%;
+
+                @media screen and (max-width: 1400px) {
+                    left: 50%;
+                    transform: translateX(-50%);
+                    top: -40%;
+                }
+
+                @media screen and (max-width: 700px) {
+                    top: -60%;
+                }
+
+            }
+        }
+
+        .dish-2,
+        .dish-4 {
+            @media screen and (max-width: 1400px) {
+                background-position: left;
+            }
+
+            .dish-content {
+                right: 5%;
+
+                @media screen and (max-width: 1400px) {
+                    left: 50%;
+                    transform: translateX(-50%);
+                    top: -40%;
+                }
+
+                @media screen and (max-width: 700px) {
+                    top: -60%;
+                }
+            }
+        }
+    }
+}
+
+/* BANNER */
+.banner-menu2 {
+    background-image: url(../img/banner.png);
+
+    a {
+        margin-top: 2rem;
+    }
+
+}
+
+/*------------ MENUS SECTION ---------------*/
+.menus {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column nowrap;
+    gap: 30px;
+    margin-top: 10rem;
+
+
+    .menus-content {
+        width: 1600px;
+        margin-top: 5rem;
+        margin-bottom: 5rem;
+        display: grid;
+        grid-template-columns: minmax(0, .8fr) minmax(0, .8fr);
+        gap: 30px;
+
+        @media screen and (max-width: 1700px) {
+            gap: 50px;
+            width: 800px;
+        }
+
+        @media screen and (max-width: 900px) {
+            width: 400px;
+        }
+
+        .menu-card {
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: center;
+            align-items: center;
+
+            .content {
+                height: 680px;
+                border: 1px solid var(--gold);
+                padding-block: 2rem;
+                position: relative;
+
+                @media screen and (max-width: 1700px) {
+                    height: auto;
+                }
+
+                h2 {
+                    font-size: clamp(2rem, 1.833rem + 0.556vw, 2.5rem);
+                    font-family: var(--main-font-family);
+                    color: var(--gold);
+                    text-align: center;
+                    margin-bottom: 3rem;
+                    position: relative;
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        bottom: -20px;
+                        width: 100px;
+                        height: 2px;
+                        background-color: var(--gold);
+                    }
+                }
+
+                ul {
+                    li {
+                        width: 90%;
+                        margin-left: clamp(2rem, 1.667rem + 1.111vw, 3rem);
+                        font-size: clamp(0.75rem, 0.667rem + 0.278vw, 1rem);
+                        font-family: var(--main-font-family);
+                        color: var(--white-letters);
+                        font-weight: 200;
+                        padding-block: .5rem;
+                        list-style-type: decimal;
+
+                        strong {
+                            font-weight: 800;
+                        }
+
+                        &::marker {
+                            color: var(--white-letters);
+                        }
+                    }
+                }
+
+                p {
+                    color: var(--white-letters);
+                    position: absolute;
+                    top: 15px;
+                    right: 15px;
+                    font-size: clamp(0.75rem, 0.417rem + 1.111vw, 1.75rem);
+                    font-weight: 800;
+                    font-family: var(--main-font-family);
+                }
+            }
+
+            .grand-reserve {
+                border: 1px solid var(--white-letters);
+                background-color: white;
+                color: black;
+
+                h2 {
+                    color: black;
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        bottom: -20px;
+                        width: 100px;
+                        height: 2px;
+                        background-color: black;
+                    }
+                }
+
+                ul li {
+                    color: black;
+
+                    &::marker {
+                        color: black;
+                    }
+                }
+
+                p {
+                    color: var(--gold);
+                }
+
+            }
+
+            a.grand-reserve {
+                transition: color .3s ease-in-out, background .3s ease-in-out;
+
+                &:hover {
+                    background-color: black;
+                    color: white;
+                }
+            }
+
+            a {
+                margin-top: 3rem;
+                transition: color .3s ease-in-out;
+
+                &:hover {
+                    color: var(--white-letters);
+                }
+            }
+
+            .esential-menu {
+                color: var(--gold);
+                border: 1px solid var(--gold);
+                transition: background .3s ease-in-out;
+
+                &:hover {
+                    background-color: var(--gold);
+                }
+            }
+        }
+
+        @media screen and (max-width: 1700px) {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+}
+
+/*---------------- ALLERGENS SECTION ---------------*/
+.allergens {
+    width: 100%;
+    height: auto;
+
+
+    .allergens-content {
+        margin-left: 9%;
+        margin-top: 5rem;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+
+        .allergens-item {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            ;
+            border: 1px solid var(--gold);
+            width: 300px;
+            padding: 1rem;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+
+            p {
+                text-transform: uppercase;
+                font-size: 1.25rem;
+                font-family: var(--main-font-family);
+                color: var(--white-letters);
+                z-index: 1;
+                transition: color .3s ease-in-out;
+            }
+
+            svg {
+                z-index: 1;
+                transition: stroke .3s ease-in-out;
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                border-radius: 20px;
+                left: -100%;
+                background-color: var(--gold);
+                transition: transform .3s ease-in-out;
+                z-index: 0;
+            }
+
+            &:hover {
+                &::after {
+                    transform: translateX(100%);
+                }
+
+                p {
+                    color: black;
+                }
+
+                svg path {
+                    stroke: black;
+                }
+            }
+
+            &:hover {
+                &::after {
+                    transform: translateX(100%);
+                }
+
+                p {
+                    color: black;
+                }
+
+                svg path {
+                    stroke: black;
+                }
+            }
+        }
+
+        @media screen and (max-width: 1400px) {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        @media screen and (max-width: 1040px) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        @media screen and (max-width: 700px) {
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            margin-left: clamp(6rem, -9rem + 48vw, 12rem);
+        }
+    }
+
+}
